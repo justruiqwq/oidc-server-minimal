@@ -1,0 +1,15 @@
+{
+  "name": "minimal-oidc-server",
+  "version": "0.1.0",
+  "description": "A tiny, dependency-free OpenID Connect provider for local development and demos.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
